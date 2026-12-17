@@ -1,4 +1,3 @@
-
 {
   "name": "larp-wallet",
   "version": "0.1.0",
@@ -15,20 +14,9 @@
   "build": {
     "appId": "com.larpwallet.desktop",
     "productName": "Larp Wallet",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "main.cjs",
-      "preload.cjs",
-      "index.html",
-      "styles.css",
-      "renderer.js",
-      "README.md"
-    ],
-    "win": {
-      "target": ["nsis"]
-    },
+    "directories": { "output": "dist" },
+    "files": ["main.cjs", "preload.cjs", "index.html", "styles.css", "renderer.js", "README.md"],
+    "win": { "target": ["nsis"] },
     "nsis": {
       "oneClick": false,
       "perMachine": false,
