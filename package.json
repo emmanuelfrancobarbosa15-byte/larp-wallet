@@ -1,3 +1,4 @@
+
 {
   "name": "larp-wallet",
   "version": "0.1.0",
@@ -31,7 +32,7 @@
       ]
     },
     "nsis": {
-      "oneClick": true,
+      "oneClick": false,
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
