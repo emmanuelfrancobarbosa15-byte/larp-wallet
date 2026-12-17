@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';script-src 'self';img-src 'self' data:;">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';script-src 'self';img-src 'self' data:; connect-src 'none';">
 <title>Larp Wallet</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -10,45 +10,207 @@
 <aside class="sidebar">
   <div class="brand"><div class="logo">L</div><div><b>Larp Wallet</b><small>YOUR WEB3 SPACE</small></div></div>
   <div class="network"><i></i> Demo network <span>⌄</span></div>
-  <nav><small>ESPACIO</small>
-    <button class="nav active" data-page="overview">▦ Resumen</button>
-    <button class="nav" data-page="assets">◈ Activos</button>
-    <button class="nav" data-page="activity">↗ Actividad</button>
-    <small>GESTIÓN</small>
-    <button class="nav" data-page="widgets">▤ Widgets</button>
-    <button class="nav" data-page="settings">⚙ Ajustes</button>
+  <nav>
+    <small data-i18n="groupSpace">ESPACIO</small>
+    <button class="nav active" type="button" data-page="overview">▦ <span data-i18n="navOverview">Resumen</span></button>
+    <button class="nav" type="button" data-page="assets">◈ <span data-i18n="navAssets">Activos</span></button>
+    <button class="nav" type="button" data-page="activity">↗ <span data-i18n="navActivity">Actividad</span></button>
+    <button class="nav" type="button" data-page="ai">✦ <span data-i18n="navAi">Larp AI</span></button>
+    <small data-i18n="groupManage">GESTIÓN</small>
+    <button class="nav" type="button" data-page="widgets">▤ <span data-i18n="navWidgets">Widgets</span></button>
+    <button class="nav" type="button" data-page="settings">⚙ <span data-i18n="navSettings">Ajustes</span></button>
   </nav>
   <div class="bottom">
-    <div class="secure">● <div><b>Modo demostración</b><small>Sin fondos reales</small></div></div>
-    <div class="profile"><div class="avatar">E</div><div><b>Usuario</b><small>Perfil local</small></div></div>
+    <div class="secure">● <div><b data-i18n="demoMode">Modo demostración</b><small data-i18n="noRealFunds">Sin fondos reales</small></div></div>
+    <div class="profile"><div class="avatar">E</div><div><b data-i18n="user">Usuario</b><small data-i18n="localProfile">Perfil local</small></div></div>
   </div>
 </aside>
+
 <main class="main">
-<header><div><small>TU ESPACIO PERSONAL</small><h1 id="pageTitle">Resumen</h1></div>
-  <div class="actions"><span class="live">● Datos simulados</span><button id="lang">ES / EN</button><button id="theme">◐</button><div class="avatar">E</div></div>
-</header>
-<section class="hero"><div><small>BALANCE TOTAL SIMULADO</small><div class="balance">$24,680.52 <em>USD</em></div>
-<div class="gain">↗ +4.82% <span>este mes</span></div></div>
-<div class="heroRight"><b>CARTERA DE PRUEBA</b><div class="wave">⌁</div><small>Valores ficticios para explorar la interfaz</small></div></section>
-<div class="section"><h2>Tus activos</h2><button data-page="assets">Ver todos ↗</button></div>
-<section class="assets">
-<article><i class="coin btc">₿</i><div><b>Bitcoin</b><small>BTC</small></div><strong>$12,430.00<small>0.1824 BTC</small></strong><label>╱╲╱╱</label></article>
-<article><i class="coin eth">◆</i><div><b>Ethereum</b><small>ETH</small></div><strong>$6,820.52<small>2.4100 ETH</small></strong><label>╱╱╲╱</label></article>
-<article><i class="coin sol">◎</i><div><b>Solana</b><small>SOL</small></div><strong>$3,240.00<small>18.500 SOL</small></strong><label>╲╱╲╱</label></article>
-<article><i class="coin usdc">$</i><div><b>USD Coin</b><small>USDC</small></div><strong>$2,190.00<small>2,190 USDC</small></strong><label>━━━━</label></article>
-</section>
-<div class="lower">
-<section class="panel"><div class="panelhead"><div><h2>Rendimiento</h2><small>Valor de cartera · Demo</small></div>
-<select id="range"><option>7D</option><option selected>1M</option><option>3M</option><option>1Y</option></select></div>
-<div class="chart"><div class="y"><span>$26k</span><span>$24k</span><span>$22k</span><span>$20k</span></div>
-<svg viewBox="0 0 700 190" preserveAspectRatio="none"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".3"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12 V190 H0Z" fill="url(#fill)"/>
-<path d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12" fill="none" stroke="var(--accent)" stroke-width="3"/></svg></div>
-<div class="x">Nov 18 <span>Nov 25</span><span>Dec 02</span><span>Dec 09</span><span>Dec 17</span></div></section>
-<section class="panel"><h2>Actividad reciente</h2><small>Movimientos de ejemplo</small>
-<div class="activity"><i>↓</i><div><b>Recibido</b><small>Bitcoin · Hoy, 10:42</small></div><strong class="gain">+0.025 BTC</strong></div>
-<div class="activity"><i>↑</i><div><b>Enviado</b><small>Ethereum · Ayer, 16:20</small></div><strong>-0.120 ETH</strong></div>
-<div class="activity"><i>⇄</i><div><b>Swap</b><small>Solana · 14 dic, 09:15</small></div><strong>12.5 SOL</strong></div></section>
+  <header>
+    <div><small data-i18n="personalSpace">TU ESPACIO PERSONAL</small><h1 id="pageTitle">Resumen</h1></div>
+    <div class="actions">
+      <span class="live">● <span data-i18n="simData">Datos simulados</span></span>
+      <button id="lang" type="button">ES / EN</button>
+      <button id="theme" type="button" title="Tema">◐</button>
+      <div class="avatar">E</div>
+    </div>
+  </header>
+
+  <!-- VISTA 1: RESUMEN -->
+  <section class="view active" data-view="overview">
+    <section class="hero">
+      <div>
+        <small data-i18n="totalBalance">BALANCE TOTAL SIMULADO</small>
+        <div class="balance">$24,680.52 <em>USD</em></div>
+        <div class="gain" id="heroGain">↗ +4.82% <span data-i18n="thisMonth">este mes</span></div>
+      </div>
+      <div class="heroRight">
+        <b data-i18n="testWallet">CARTERA DE PRUEBA</b>
+        <div class="wave">⌁</div>
+        <small data-i18n="demoValuesNote">Valores ficticios para explorar la interfaz</small>
+      </div>
+    </section>
+
+    <div class="section">
+      <h2 data-i18n="yourAssets">Tus activos</h2>
+      <button type="button" data-page="assets" data-i18n="viewAll">Ver todos ↗</button>
+    </div>
+
+    <section class="assets" id="overviewAssets"></section>
+
+    <div class="lower">
+      <section class="panel">
+        <div class="panelhead">
+          <div><h2 data-i18n="performance">Rendimiento</h2><small data-i18n="portfolioDemo">Valor de cartera · Demo</small></div>
+          <select id="range">
+            <option value="7D">7D</option>
+            <option value="1M" selected>1M</option>
+            <option value="3M">3M</option>
+            <option value="1Y">1Y</option>
+          </select>
+        </div>
+        <div class="chart">
+          <div class="y" id="chartY"><span>$26k</span><span>$24k</span><span>$22k</span><span>$20k</span></div>
+          <svg viewBox="0 0 700 190" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="var(--accent)" stop-opacity=".32"/>
+                <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path id="chartArea" d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12 V190 H0Z" fill="url(#fill)"/>
+            <path id="chartLine" d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12" fill="none" stroke="var(--accent)" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="x" id="chartX">Nov 18 <span>Nov 25</span><span>Dec 02</span><span>Dec 09</span><span>Dec 17</span></div>
+      </section>
+
+      <section class="panel">
+        <h2 data-i18n="recentActivity">Actividad reciente</h2>
+        <small data-i18n="sampleMovements">Movimientos de ejemplo</small>
+        <div id="overviewActivity"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- VISTA 2: ACTIVOS -->
+  <section class="view" data-view="assets">
+    <div class="panel">
+      <div class="panelhead">
+        <div>
+          <h2 data-i18n="demoPortfolio">Portafolio de demostración</h2>
+          <small data-i18n="assetSub">Saldos, precios y peso ficticio por activo</small>
+        </div>
+        <button type="button" class="chip-btn" data-page="overview" data-i18n="backOverview">← Volver a Resumen</button>
+      </div>
+      <div class="assets view-gap" id="assetsList"></div>
+      <div id="assetDetail" class="view-gap" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- VISTA 3: ACTIVIDAD -->
+  <section class="view" data-view="activity">
+    <div class="panel">
+      <div class="panelhead">
+        <div>
+          <h2 data-i18n="activityTitle">Historial de actividad simulada</h2>
+          <small data-i18n="activitySub">Movimientos educativos sin conexión a blockchain</small>
+        </div>
+        <div class="filter-bar" id="activityFilters">
+          <button type="button" class="chip-btn active" data-filter="all" data-i18n="filterAll">Todos</button>
+          <button type="button" class="chip-btn" data-filter="received" data-i18n="filterReceived">Recibidos</button>
+          <button type="button" class="chip-btn" data-filter="sent" data-i18n="filterSent">Enviados</button>
+          <button type="button" class="chip-btn" data-filter="swap" data-i18n="filterSwap">Swap</button>
+          <button type="button" class="chip-btn" data-filter="deposit" data-i18n="filterDeposit">Depósitos</button>
+          <select id="statusFilter"><option value="all" data-i18n="allStatus"></option><option value="completed" data-i18n="completed"></option><option value="pending" data-i18n="pending"></option><option value="failed" data-i18n="failed"></option></select>
+        </div>
+      </div>
+      <div id="activityFull" class="view-gap"></div>
+    </div>
+  </section>
+
+  <!-- VISTA 4: LARP AI -->
+  <section class="view" data-view="ai">
+    <div class="panel ai-panel">
+      <div class="panelhead">
+        <div>
+          <h2>✦ Larp AI</h2>
+          <small data-i18n="aiSub">Asistente educativo local · Sin claves API expuestas</small>
+        </div>
+        <button type="button" class="chip-btn" id="clearChat" data-i18n="clearChat">Limpiar chat</button>
+      </div>
+      <div class="ai-chips">
+        <button type="button" class="chip-btn ai-quick" data-i18n="q1">¿Qué es una blockchain?</button>
+        <button type="button" class="chip-btn ai-quick" data-i18n="q2">Explícame mi portafolio demo</button>
+        <button type="button" class="chip-btn ai-quick" data-i18n="q3">¿Qué es el gas?</button>
+        <button type="button" class="chip-btn ai-quick" data-i18n="q4">¿Qué es USDC?</button>
+      </div>
+      <div class="chat-box" id="chatBox"></div>
+      <form class="chat-input" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Pregunta sobre cripto, redes, comisiones o tus datos demo..." autocomplete="off">
+        <button type="submit" class="primary-btn" data-i18n="send">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- VISTA 5: WIDGETS -->
+  <section class="view" data-view="widgets">
+    <div class="lower">
+      <section class="panel">
+        <h2 data-i18n="widgetStatus">Widget de estado</h2>
+        <small data-i18n="widgetStatusSub">Resumen rápido del entorno local</small>
+        <div class="activity"><div><b data-i18n="runMode">Modo de ejecución</b><small data-i18n="runModeSub">Simulación educativa en escritorio</small></div><strong class="gain">DEMO</strong></div>
+        <div class="activity"><div><b data-i18n="keyCustody">Custodia de claves</b><small data-i18n="keyCustodySub">Deshabilitada por diseño</small></div><strong data-i18n="readOnly">Solo lectura</strong></div>
+      </section>
+      <section class="panel">
+        <h2 data-i18n="widgetDist">Widget de distribución</h2>
+        <small data-i18n="widgetDistSub">Peso aproximado en cartera demo</small>
+        <div class="activity"><div><b>BTC + ETH</b><small data-i18n="mainAssets">Activos principales simulados</small></div><strong>78.0%</strong></div>
+        <div class="activity"><div><b>SOL + USDC</b><small data-i18n="altAssets">Liquidez y red alternativa demo</small></div><strong>22.0%</strong></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- VISTA 6: AJUSTES -->
+  <section class="view" data-view="settings">
+    <div class="panel">
+      <div class="panelhead">
+        <div>
+          <h2 data-i18n="settingsTitle">Ajustes de la aplicación</h2>
+          <small data-i18n="settingsSub">Personalización visual y preferencias locales</small>
+        </div>
+      </div>
+      <div class="settings-list">
+        <div class="activity">
+          <div><b data-i18n="visualTheme">Tema visual</b><small data-i18n="visualThemeSub">Alterna entre modo oscuro y modo claro</small></div>
+          <button type="button" class="chip-btn" id="settingsThemeBtn" data-i18n="toggleTheme">Cambiar tema</button>
+        </div>
+        <div class="activity">
+          <div><b data-i18n="uiLang">Idioma de la interfaz</b><small data-i18n="uiLangSub">Alterna entre Español (ES) e Inglés (EN)</small></div>
+          <button type="button" class="chip-btn" id="settingsLangBtn">ES / EN</button>
+        </div>
+        <div class="activity">
+          <div><b data-i18n="accentColor">Color de acento</b><small data-i18n="accentColorSub">Personaliza el color principal de la interfaz</small></div>
+          <div class="swatches" id="colorSwatches">
+            <button type="button" class="swatch" data-color="#8b7cff" style="background:#8b7cff" title="Violet"></button>
+            <button type="button" class="swatch" data-color="#43d6a0" style="background:#43d6a0" title="Mint"></button>
+            <button type="button" class="swatch" data-color="#4ea8ff" style="background:#4ea8ff" title="Blue"></button>
+            <button type="button" class="swatch" data-color="#ff8a65" style="background:#ff8a65" title="Coral"></button>
+            <button type="button" class="swatch" data-color="#f6c453" style="background:#f6c453" title="Amber"></button>
+          </div>
+        </div>
+        <div class="activity">
+          <div><b data-i18n="secScope">Seguridad y alcance</b><small data-i18n="secScopeSub">Modo demostración activo · Sin fondos reales ni claves privadas</small></div>
+          <strong class="gain" data-i18n="active">Activo</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>LARP WALLET · v0.1.0 <span data-i18n="footerNote">Prototipo educativo · No conecta con blockchains</span></footer>
+</main>
 </div>
-<footer>LARP WALLET · v0.1.0 <span>Prototipo educativo · No conecta con blockchains</span></footer>
-</main></div><script src="renderer.js"></script></body></html>
+<script src="renderer.js"></script>
+</body>
+</html>

@@ -1,22 +1,33 @@
 const { app, BrowserWindow } = require('electron');
 const path = require('node:path');
+
 function createWindow() {
   const win = new BrowserWindow({
-    width: 1440, height: 920, minWidth: 1050, minHeight: 700,
-    backgroundColor: '#0b0d12', title: 'Larp Wallet',
+    width: 1440,
+    height: 920,
+    minWidth: 1050,
+    minHeight: 700,
+    backgroundColor: '#0b0d12',
+    title: 'Larp Wallet',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
-      contextIsolation: true, nodeIntegration: false, sandbox: true
+      contextIsolation: true,
+      nodeIntegration: false,
+      sandbox: true
     }
   });
+  win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  win.webContents.on('will-navigate', event => event.preventDefault());
   win.loadFile('index.html');
 }
+
 app.whenReady().then(() => {
   createWindow();
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow();
   });
 });
+
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') app.quit();
 });

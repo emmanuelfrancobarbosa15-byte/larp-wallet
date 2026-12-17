@@ -3,11 +3,13 @@
 Interfaz de escritorio educativa para Windows 11.
 
 ## Incluye
-- Dashboard de escritorio con Electron.
-- Saldos ficticios de BTC, ETH, SOL y USDC.
-- Actividad de ejemplo y gráfico ilustrativo.
-- Selector de idioma ES/EN y tema claro/oscuro.
-- Compilación de instalador Windows mediante GitHub Actions.
+- Dashboard de escritorio con Electron y navegación funcional entre secciones.
+- Saldos ficticios de BTC, ETH, SOL y USDC con detalle individual en **Activos**.
+- Historial de **Actividad** simulada con filtros por tipo y estado.
+- Gráfico de rendimiento interactivo por rango (`7D`, `1M`, `3M`, `1Y`).
+- **Ajustes** con tema claro/oscuro, idioma ES/EN y personalización de color de acento (persistentes en `localStorage`).
+- **Larp AI** integrado de forma local y educativa (sin claves API expuestas en el frontend).
+- Compilación de instalador Windows mediante GitHub Actions (`oneClick: false`, `--publish never`).
 
 ## Crear el instalador
 1. Sube todos los archivos de este proyecto a la raíz del repositorio.
