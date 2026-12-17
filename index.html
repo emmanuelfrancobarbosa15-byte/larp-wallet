@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';script-src 'self';img-src 'self' data:;">
+<title>Larp Wallet</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">L</div><div><b>Larp Wallet</b><small>YOUR WEB3 SPACE</small></div></div>
+  <div class="network"><i></i> Demo network <span>⌄</span></div>
+  <nav><small>ESPACIO</small>
+    <button class="nav active" data-page="overview">▦ Resumen</button>
+    <button class="nav" data-page="assets">◈ Activos</button>
+    <button class="nav" data-page="activity">↗ Actividad</button>
+    <small>GESTIÓN</small>
+    <button class="nav" data-page="widgets">▤ Widgets</button>
+    <button class="nav" data-page="settings">⚙ Ajustes</button>
+  </nav>
+  <div class="bottom">
+    <div class="secure">● <div><b>Modo demostración</b><small>Sin fondos reales</small></div></div>
+    <div class="profile"><div class="avatar">E</div><div><b>Usuario</b><small>Perfil local</small></div></div>
+  </div>
+</aside>
+<main class="main">
+<header><div><small>TU ESPACIO PERSONAL</small><h1 id="pageTitle">Resumen</h1></div>
+  <div class="actions"><span class="live">● Datos simulados</span><button id="lang">ES / EN</button><button id="theme">◐</button><div class="avatar">E</div></div>
+</header>
+<section class="hero"><div><small>BALANCE TOTAL SIMULADO</small><div class="balance">$24,680.52 <em>USD</em></div>
+<div class="gain">↗ +4.82% <span>este mes</span></div></div>
+<div class="heroRight"><b>CARTERA DE PRUEBA</b><div class="wave">⌁</div><small>Valores ficticios para explorar la interfaz</small></div></section>
+<div class="section"><h2>Tus activos</h2><button data-page="assets">Ver todos ↗</button></div>
+<section class="assets">
+<article><i class="coin btc">₿</i><div><b>Bitcoin</b><small>BTC</small></div><strong>$12,430.00<small>0.1824 BTC</small></strong><label>╱╲╱╱</label></article>
+<article><i class="coin eth">◆</i><div><b>Ethereum</b><small>ETH</small></div><strong>$6,820.52<small>2.4100 ETH</small></strong><label>╱╱╲╱</label></article>
+<article><i class="coin sol">◎</i><div><b>Solana</b><small>SOL</small></div><strong>$3,240.00<small>18.500 SOL</small></strong><label>╲╱╲╱</label></article>
+<article><i class="coin usdc">$</i><div><b>USD Coin</b><small>USDC</small></div><strong>$2,190.00<small>2,190 USDC</small></strong><label>━━━━</label></article>
+</section>
+<div class="lower">
+<section class="panel"><div class="panelhead"><div><h2>Rendimiento</h2><small>Valor de cartera · Demo</small></div>
+<select id="range"><option>7D</option><option selected>1M</option><option>3M</option><option>1Y</option></select></div>
+<div class="chart"><div class="y"><span>$26k</span><span>$24k</span><span>$22k</span><span>$20k</span></div>
+<svg viewBox="0 0 700 190" preserveAspectRatio="none"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".3"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12 V190 H0Z" fill="url(#fill)"/>
+<path d="M0 140 C35 130 45 145 75 112 S120 120 150 95 S205 115 235 82 S280 90 315 65 S365 92 400 75 S450 80 485 48 S540 65 570 35 S630 55 700 12" fill="none" stroke="var(--accent)" stroke-width="3"/></svg></div>
+<div class="x">Nov 18 <span>Nov 25</span><span>Dec 02</span><span>Dec 09</span><span>Dec 17</span></div></section>
+<section class="panel"><h2>Actividad reciente</h2><small>Movimientos de ejemplo</small>
+<div class="activity"><i>↓</i><div><b>Recibido</b><small>Bitcoin · Hoy, 10:42</small></div><strong class="gain">+0.025 BTC</strong></div>
+<div class="activity"><i>↑</i><div><b>Enviado</b><small>Ethereum · Ayer, 16:20</small></div><strong>-0.120 ETH</strong></div>
+<div class="activity"><i>⇄</i><div><b>Swap</b><small>Solana · 14 dic, 09:15</small></div><strong>12.5 SOL</strong></div></section>
+</div>
+<footer>LARP WALLET · v0.1.0 <span>Prototipo educativo · No conecta con blockchains</span></footer>
+</main></div><script src="renderer.js"></script></body></html>
